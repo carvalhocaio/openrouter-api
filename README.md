@@ -1,10 +1,22 @@
 # OpenRouter API in Python
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![OpenRouter](https://img.shields.io/badge/OpenRouter-Unified%20LLM%20API-6467F2)](https://openrouter.ai/)
+[![uv](https://img.shields.io/badge/managed%20with-uv-DE5FE9)](https://docs.astral.sh/uv/)
+
 A compact learning project inspired by the Real Python tutorial on OpenRouter.
 
 This repository is meant to learn and demonstrate how to use OpenRouter's unified API in Python to work with multiple LLM providers.
 
-## Project Goal
+## Table of Contents
+
+- [Project goal](#project-goal)
+- [Project structure](#project-structure)
+- [Dependencies](#dependencies)
+- [Quick start](#quick-start)
+- [Reference](#reference)
+
+## Project goal
 
 The examples focus on:
 
@@ -15,13 +27,15 @@ The examples focus on:
 - routing requests with provider preferences (price-aware)
 - using fallback models for reliability
 
-## What This Project Includes
+## Project structure
 
-- `get_models.py`: Lists models available to your API key.
-- `ask_auto_model.py`: Sends a prompt using `openrouter/auto`.
-- `ask_specific_model.py`: Sends a prompt to a specific model.
-- `route_requests.py`: Demonstrates provider routing configuration.
-- `fallback_models.py`: Demonstrates model fallback behavior.
+| Script | Description |
+| --- | --- |
+| `get_models.py` | Lists models available to your API key. |
+| `ask_auto_model.py` | Sends a prompt using `openrouter/auto`. |
+| `ask_specific_model.py` | Sends a prompt to a specific model. |
+| `route_requests.py` | Demonstrates provider routing configuration. |
+| `fallback_models.py` | Demonstrates model fallback behavior. |
 
 ## Dependencies
 
@@ -32,7 +46,7 @@ The examples focus on:
 
 Dependencies are declared in `pyproject.toml`.
 
-## Quick Start
+## Quick start
 
 ```bash
 # install dependencies
